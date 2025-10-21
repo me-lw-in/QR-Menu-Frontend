@@ -1,0 +1,29 @@
+.logo-container {
+  background: var(--primary-gradient);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 50%;
+}
+
+.logo {
+  /* border: 2px solid black; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+
+  width: 70%;
+  height: 50%;
+}
+
+.logo h1 {
+  color: white;
+  font-size: 3.3em;
+}
+
+.logo img {
+  height: auto;
+  width: 75px;
+}

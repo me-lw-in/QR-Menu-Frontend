@@ -1,0 +1,166 @@
+.main-login-container {
+  /* padding: 2%; */
+  width: 100vw;
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+.login-wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  /* border-radius: 20px; */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.571); /*This is a common value for a subtle shadow */
+  --logo-container-height: 100%;
+  --logo-container-width: 50%;
+  --logo-width: 70%;
+  --logo-height: 50%;
+}
+
+
+.login-page {
+  width: 50%;
+  height: 100%;
+}
+
+.login-page-container {
+  /* border: 1px solid #764ba2; */
+  box-shadow: 0 4px 20px #764ba29e;
+  box-sizing: border-box;
+  /* height: 70%; */
+  width: 70%;
+  margin: 15%;
+  border-radius: 20px;
+  padding: 30px;
+}
+
+.heading-container {
+  padding-top: 3%;
+}
+
+.welcome-heading {
+  font-size: 2em;
+  font-weight: 600;
+  color: var(--main-heading-color);
+  width: 100%;
+  text-align: center;
+}
+
+.welcome-sub-heading {
+  color: var(--sub-heading-color);
+  text-align: center;
+  font-weight: 400;
+}
+
+.credentials-container {
+  padding-bottom: 5%;
+  padding-top: 14%;
+  padding-left: 6%;
+  padding-right: 6%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+  gap: 20px;
+}
+
+.input-username {
+  width: 100%;
+}
+
+.input-username input {
+  width: 100%;
+  height: 35px;
+  border-radius: 20px;
+  border: 1px solid #868686;
+  padding-top: 5%;
+  padding-bottom: 5%;
+  padding-left: 20px;
+  box-sizing: border-box;
+}
+
+.input-password {
+  width: 100%;
+}
+.input-password input {
+  width: 100%;
+  height: 35px;
+  border-radius: 20px;
+  border: 1px solid #868686;
+  padding-top: 5%;
+  padding-bottom: 5%;
+  padding-left: 20px;
+  box-sizing: border-box;
+}
+
+.forgot-and-remember-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding-left: 20px;
+  padding-right: 20px;
+  box-sizing: border-box;
+}
+
+.rememberme-main-container {
+  display: flex;
+  gap: 10px;
+}
+
+.remember-me-checkbox input {
+  margin: 0;
+  padding: 0;
+}
+
+.remember-me {
+  color: var(--sub-heading-color);
+  font-size: 0.9em;
+}
+
+.forgot-password {
+  color: var(--sub-heading-color);
+  font-size: 0.9em;
+}
+
+.login-button-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap:20px;
+  width: 300px;
+}
+
+.login-button {
+  width: 100%;
+  background: var(--primary-gradient);
+  color: var(--logo-headin-white);
+  text-align: center;
+  padding: 10px;
+  box-sizing: border-box;
+  border-radius: 20px;
+  border: none;
+  color: white;
+  font: inherit;
+  outline: none;
+}
+
+.login-button:hover {
+  cursor: pointer;
+}
+
+.signup-container {
+  color: inherit;
+  font-size: 0.9em;
+}
+
+.signup-container > span:hover{
+  color:   #764ba2;
+  font-weight: 600;
+}
+
+
+.login-link {
+  color: var(--main-heading-color);
+}

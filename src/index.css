@@ -1,0 +1,95 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+:root {
+  --primary-gradient: linear-gradient(#667eea 0%, #764ba2 100%);
+  --font-family-body: "Poppins", sans-serif;
+  --logo-headin-white: white;
+  --main-heading-color: #212020;
+  --sub-heading-color: #696969;
+  --hover-color: #8c73cc;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+#root {
+  height: 100vh;
+}
+
+body {
+  font-family: var(--font-family-body);
+}
+
+a {
+  text-decoration: none;
+}
+
+a:visited {
+  color: white;
+}
+
+a.black-visited-link:visited {
+  color: var(--sub-heading-color); /* This overrides the default for this specific link */
+}
+
+.border{
+  border: 1px solid black;
+}
+
+.box-shadow{
+  box-shadow: 0 4px 10px #764ba2;
+}
+
+.padding{
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.border-radius{
+  border-radius: 20px;
+}
+
+.font-color{
+  color: white
+}
+
+.bold{
+  font-weight: 600;
+}
+
+.normal{
+  font-weight: 400;
+}
+
+
+.user-deets-style{
+  display: flex;
+  font-size: 0.7em;
+  font-weight: 400;
+  gap: 2%;
+}
+
+.cursor{
+  cursor: pointer;
+}
+
+.header-button{
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  transition: background-color 0.3s ease-in-out;
+}
+.header-button:hover{
+  background-color: var(--hover-color);
+}

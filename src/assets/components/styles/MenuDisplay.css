@@ -1,0 +1,135 @@
+.menu-dispay-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9em;
+}
+
+.categories-header {
+  width: 100%;
+  padding: 10px;
+  font-size: 0.8em;
+  background-color: #f7f7f7;
+  border-radius: 10px;
+  border: 1px solid #d4d3d3b0;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.left-arrow {
+  border: none;
+  background: none;
+}
+
+.right-arrow {
+  border: none;
+  background: none;
+}
+
+.category-container {
+  display: flex;
+  gap: 1em;
+  font-size: 0.8em;
+  color: #6b6f7d;
+  font-weight: 600;
+  justify-content: space-around;
+  width: 100%;
+}
+
+.active-category{
+  
+  color: #764ba2
+}
+
+.menu-input-edit{
+  font-size: 1em;
+  color: var(--main-heading-color);
+  border: 1px solid #696969;
+  border-radius: 5px;
+}
+
+.items-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8em;
+}
+
+.dish-container {
+  display: flex;
+  border: 1px solid #d4d3d3b0;
+  padding: 15px;
+  width: 100%;
+  border-radius: 10px;
+  gap: 0.8em;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 5px #9696969e;
+}
+
+.veg-nonveg {
+  height: 15px;
+  width: 15px;
+  background-color: #008000;
+  border-radius: 50%;
+}
+
+.dish-name {
+  font-size: 0.7em;
+  font-weight: 500;
+  flex: 50%;
+  text-align: center;
+}
+
+.dish-price {
+  font-size: 0.7em;
+  font-weight: 500;
+  color: #6b6f7d;
+  flex: 20%;
+  text-align: right;
+}
+
+.toggle-button {
+  height: 20px;
+  width: 40px;
+  border-radius: 20px;
+  background-color: #d4d3d3b0;
+  border: 1px solid #b8b9bb;
+  position: relative;
+  /* flex:10%; */
+}
+
+.toggle-button-circle {
+  position: absolute;
+  height: 100%;
+  width: 50%;
+  background-color: rgb(41, 167, 41);
+  border-radius: 50%;
+  right: 0;
+}
+
+.save-button-container {
+  display: flex;
+  justify-content: center;
+}
+
+.save-button {
+  width: 30%;
+  background: var(--primary-gradient);
+  color: var(--logo-headin-white);
+  text-align: center;
+  padding: 10px;
+  box-sizing: border-box;
+  font-size: 0.8em;
+  border-radius: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  color: white;
+  outline: none;
+  margin: auto;
+  margin-top: 1em;
+}

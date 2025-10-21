@@ -1,0 +1,207 @@
+.signup-wrapper {
+  display: flex;
+  height: 100%;
+}
+
+.signup-form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50%;
+}
+
+.signup-form {
+  box-shadow: 0 4px 20px #764ba29e;
+  border-radius: 20px;
+  padding: 30px;
+  box-sizing: border-box;
+  /* min-height: 70%; */
+  width: 70%;
+  margin: 15%;
+}
+
+.heading-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.main-heading {
+  font-size: 1.3em;
+  font-weight: 600;
+  color: var(--main-heading-color);
+  text-align: center;
+}
+
+.sub-heading {
+  color: var(--sub-heading-color);
+  font-size: 1em;
+  font-weight: 400;
+  text-align: center;
+}
+
+.input-container {
+  margin-top: 5%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.input-box {
+  width: 100%;
+}
+
+.input-box > input {
+  width: 100%;
+  height: 35px;
+  border-radius: 20px;
+  border: 1px solid #868686;
+  padding-top: 5%;
+  padding-bottom: 5%;
+  padding-left: 20px;
+  box-sizing: border-box;
+}
+
+.input-box > select {
+  width: 100%;
+  height: 55px;
+  border-radius: 20px;
+  border: 1px solid #868686;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 20px;
+  box-sizing: border-box;
+}
+
+.next-btn-container {
+  margin-top: 10px;
+}
+
+.next-btn-container button {
+  border: none;
+  background: var(--primary-gradient);
+  color: var(--logo-headin-white);
+  padding: 15px;
+  border-radius: 20px;
+  font: inherit;
+  width: 250px;
+}
+
+.disabled {
+  background: linear-gradient(#a3a3a3 0%, #c2c2c2 100%);
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.next-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.txt {
+  font-size: 1em;
+  font-weight: 500;
+}
+
+.back-to-login {
+  color: var(--sub-heading-color);
+}
+
+.back-to-login:hover {
+  font-weight: 500;
+}
+
+.butns-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  width: 100%;
+}
+
+.otp-verify-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 0px 0px 0px 10px;
+  margin: 10px 0px;
+}
+
+.otp-container {
+  display: flex;
+  justify-content: space-between;
+  width: 70%;
+}
+
+.otp-container > input {
+  width: 50px; /* Define a fixed width for the box */
+  height: 50px; /* Make it square-like */
+  text-align: center; /* Center the text inside the box */
+  font-size: 20px;
+  border: 1px solid #ccc; /* Border style */
+  border-radius: 8px; /* Slightly rounded corners */
+  outline: none;
+}
+
+.otp-container > input:focus {
+  border-color: #6a0dad; /* A distinct color when active (e.g., your purple) */
+  box-shadow: 0 0 0 1px #6a0dad;
+}
+
+.verify-btn {
+  padding: 13px;
+  width: 20%;
+  text-align: center;
+  align-items: center;
+  border: none;
+  background: var(--primary-gradient);
+  color: var(--logo-headin-white);
+  border-radius: 20px;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+.input-group {
+  display: flex;
+  width: 100%;
+  height: 35px;
+  border-radius: 20px;
+  border: 1px solid #868686;
+  box-sizing: border-box;
+  justify-content: space-between;
+  padding: 27px 10px;
+  align-items: center;
+}
+
+.phone-input {
+  border: none;
+  flex-grow: 1;
+  outline: none;
+  background: transparent;
+  padding: 10px 15px;
+}
+
+.send-otp-button {
+  color: var(--logo-headin-white);
+  background: var(--primary-gradient);
+  border: none;
+  border-radius: 20px;
+  font-size: medium;
+  padding: 10px;
+}
+
+.first-grp {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.extra-modifications {
+  justify-content: space-between;
+  min-height: 380px;
+}
+
+.back-to-login {
+  text-align: center;
+}

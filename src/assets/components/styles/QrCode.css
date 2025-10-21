@@ -1,0 +1,35 @@
+.qr-code-main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.qr-code-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 35px;
+  border-radius: 10px;
+}
+
+.download-button-container {
+  display: flex;
+}
+
+.download-button {
+  background: var(--primary-gradient);
+  color: var(--logo-headin-white);
+  text-align: center;
+  padding: 10px;
+  box-sizing: border-box;
+  font-size: 1.5em;
+  font-weight: 620;
+  border-radius: 20px;
+  border: none;
+  color: white;
+  outline: none;
+  margin: auto;
+  margin-top: 1em;
+  display: flex;
+  align-items: center;
+}
